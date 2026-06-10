@@ -3,7 +3,7 @@ name: update-github-info
 description: Update GitHub information from blog sources
 on:
   schedule:
-    - cron: '17 9 * * *'  # Daily at 9 AM UTC
+    - cron: '0 9 * * *'
   workflow_dispatch: {}
 
 permissions:
